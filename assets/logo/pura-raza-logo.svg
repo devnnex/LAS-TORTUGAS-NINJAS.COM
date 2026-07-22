@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-labelledby="title desc">
+  <title id="title">Pura Raza Asados &amp; Parrilla</title>
+  <desc id="desc">Logo circular dorado con llama y texto del restaurante.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F1C232"/>
+      <stop offset="1" stop-color="#D4A017"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="120" rx="0" fill="#0B0B0B"/>
+  <circle cx="60" cy="60" r="42" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <path fill="url(#gold)" d="M61 24c10 13 2 22 14 34 7 7 12 15 10 26-2 16-15 28-31 28-15 0-29-11-31-27-2-15 8-25 17-34 7-7 13-14 12-27 7 5 11 13 9 23 8-6 9-14 0-23Z"/>
+  <path fill="#0B0B0B" d="M58 55c6 8 1 13 8 20 4 4 7 9 6 15-1 9-8 15-17 15-8 0-15-6-17-14-1-9 5-15 10-20 4-4 8-8 7-16 4 3 6 8 5 13 5-4 5-8-2-13Z"/>
+  <text x="120" y="54" fill="#F5F5F5" font-family="Bebas Neue, Arial, sans-serif" font-size="37">PURA RAZA</text>
+  <text x="120" y="86" fill="#D4A017" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700">ASADOS &amp; PARRILLA</text>
+</svg>

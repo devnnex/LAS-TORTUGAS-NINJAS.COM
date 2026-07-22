@@ -1,0 +1,10 @@
+Generated project images for Las Tortugas Pizzeria:
+
+assets/images/pizza-hero-sourdough.png - AI-generated photorealistic sourdough pizza hero image.
+assets/images/pizza-pepperoni.png - AI-generated photorealistic pepperoni sourdough pizza.
+assets/images/pizza-vegetariana.png - AI-generated photorealistic vegetarian sourdough pizza.
+assets/images/pizza-burrata-pesto.png - AI-generated photorealistic burrata and pesto sourdough pizza.
+assets/images/pizza-ingredientes-masa-madre.png - AI-generated photorealistic sourdough and fresh ingredients image.
+assets/images/pizza-domicilios.png - AI-generated photorealistic pizza delivery box image.
+
+Legacy stock assets from the previous site remain in the folder but are no longer referenced by index.html.
